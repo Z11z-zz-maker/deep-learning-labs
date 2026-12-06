@@ -7,19 +7,20 @@
 <style>
   :root{--bg:#f3f5f9;--card:#fff;--line:#e4e8f0;--text:#1f2937;--muted:#6b7280;--pri:#4f7cff;--ok:#16a34a}
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{width:100%;overflow-x:hidden}
   body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
-  .wrap{max-width:720px;margin:0 auto;padding:16px 14px 40px}
+  .wrap{max-width:720px;margin:0 auto;padding:16px 14px 40px;overflow-wrap:anywhere}
   h1{font-size:19px;margin:6px 0 2px}
   .sub{color:var(--muted);font-size:12px;margin-bottom:14px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:14px;box-shadow:0 2px 8px rgba(31,41,55,.04)}
   .task{font-size:16px;font-weight:600;margin-bottom:8px}
   .bar{height:8px;border-radius:6px;background:#e9eefb;overflow:hidden;margin-top:10px}
   .bar>i{display:block;height:100%;background:linear-gradient(90deg,#7aa0ff,#4f7cff);border-radius:6px}
-  .step{color:var(--muted);font-size:13px;margin-top:8px}
+  .step{color:var(--muted);font-size:13px;margin-top:8px;word-break:break-word}
   h2{font-size:14px;margin:0 0 8px;color:#374151}
   .row{padding:9px 0;border-bottom:1px dashed var(--line)}
   .row:last-child{border-bottom:0}
-  .msg{font-size:13.5px;word-break:break-word}
+  .msg{font-size:13.5px;word-break:break-word;overflow-wrap:anywhere}
   .tm{color:var(--muted);font-size:12px;margin-top:2px}
   .live{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
   .pulse{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:p 1.6s infinite}
