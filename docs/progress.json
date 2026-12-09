@@ -1,6 +1,6 @@
 {
-  "task": "安装 Codex CLI（Windows）",
-  "progress": 80,
-  "step": "已装 0.174.0 + 桌面快捷方式 + PATH，界面可启动；卡在登录：OpenAI 端点被阻断，待选择「代理」或「第三方 API」",
-  "updated": "2026-12-06 14:22:15"
+  "task": "安装官方 Codex 桌面版（Windows）",
+  "progress": 90,
+  "step": "已装 OpenAI.Codex 26.1201.5006.0（694 MB MSIX，签名有效），桌面快捷方式已建，应用已启动；仍卡在登录：OpenAI 网络不可达",
+  "updated": "2026-12-09 10:13:25"
 }
